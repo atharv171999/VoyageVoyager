@@ -67,7 +67,7 @@ export default function FAQsPage() {
       id: 4,
       category: "Cancellations",
       title: "How do I cancel my booking?",
-      content: "To cancel, please email support@voyagevoyager.com with your Booking ID in the subject line. We process all cancellation requests within 2 business days."
+      content: "To cancel, please email info@voyagevoyager.com with your Booking ID in the subject line. We process all cancellation requests within 2 business days."
     },
     {
       id: 5,

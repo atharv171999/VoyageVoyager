@@ -47,7 +47,7 @@ export default function HomeContact() {
                 </div>
                 <div>
                   <p className="text-[10px] font-black uppercase tracking-widest text-zinc-400 mb-1">Direct Inquiry</p>
-                  <p className="text-sm font-bold text-black dark:text-white">hello@voyagevoyager.com</p>
+                  <p className="text-sm font-bold text-black dark:text-white">info@voyagevoyager.com</p>
                 </div>
               </div>
 

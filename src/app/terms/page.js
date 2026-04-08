@@ -85,7 +85,7 @@ export default function TermsPage() {
     {
       title: "7. Privacy and Data Support",
       content:
-        "Your privacy is important to us. We only collect and use your personal information as necessary to provide our travel services. For detailed info, please contact our legal team at legal@voyagevoyager.com or review our full Privacy Policy.",
+        "Your privacy is important to us. We only collect and use your personal information as necessary to provide our travel services. For detailed info, please contact our legal team at info@voyagevoyager.com or review our full Privacy Policy.",
     },
   ];
 
@@ -122,7 +122,7 @@ export default function TermsPage() {
             Our legal and support teams are here to help you understand your rights and responsibilities.
           </p>
           <a
-            href="mailto:support@voyagevoyager.com"
+            href="mailto:info@voyagevoyager.com"
             className="inline-flex items-center font-bold text-[#7c3aed] hover:underline"
           >
             Contact Legal Support

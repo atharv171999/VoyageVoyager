@@ -114,7 +114,7 @@ export default function TourDetailsPage() {
                   Need more information?
                 </h4>
                 <p className="text-sm font-bold text-black dark:text-white">
-                  Contact our travel specialists at <span className="text-[#7c3aed]">hello@voyagevoyager.com</span> for a customized itinerary.
+                  Contact our travel specialists at <span className="text-[#7c3aed]">info@voyagevoyager.com</span> for a customized itinerary.
                 </p>
               </div>
             </div>
